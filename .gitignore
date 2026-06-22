@@ -52,6 +52,7 @@ Thumbs.db
 # Jupyter Notebook
 .ipynb_checkpoints
 notebook/.ipynb_checkpoints/
+notebook/
 .jupyter/
 
 # Testing & Coverage

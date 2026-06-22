@@ -42,7 +42,7 @@ Have an ongoing conversation with an AI career coach about:
 
 Below is a screenshot of the AI Resume Suite home page:
 
-![AI Resume Suite Home Page](screenshot/Screenshot%202026-06-22%20165603.png)
+![AI Resume Suite Home Page](screenshot/home_interface.png)
 
 The home page provides access to the four tools:
 - ✅ Resume Checker
