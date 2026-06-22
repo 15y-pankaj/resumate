@@ -1,0 +1,84 @@
+# Virtual Environment
+r_venv/
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+notebook/.ipynb_checkpoints/
+.jupyter/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS Files
+.DS_Store
+*.dll
+*.exe
+
+# Project Specific
+screenshot/
+*.jpg
+*.png
+*.pdf
+*.xlsx
+*.csv
+
+# Streamlit
+.streamlit/
+.streamlit/secrets.toml
+
+# Miscellaneous
+*.log
+*.pot
+.cache/
+.idea/
