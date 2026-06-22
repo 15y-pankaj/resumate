@@ -18,7 +18,7 @@ Get a detailed evaluation of your resume including:
 Create tailored cover letters in seconds by:
 - Pasting a job description
 - Uploading your resume
-- Generating a 200-250 word professional cover letter
+- Generating a 300-350 word professional cover letter
 - Downloading as Markdown
 
 ### 3. 🎯 Resume Matcher & Scorer
@@ -40,13 +40,15 @@ Have an ongoing conversation with an AI career coach about:
 
 ## 📸 Screenshots
 
-Check the `screenshots/` folder for visual demonstrations of the AI Resume Suite:
+Below is a screenshot of the AI Resume Suite home page:
 
-- Home page overview
-- Resume Checker tool
-- Cover Letter Generator
-- Resume Matcher & Scorer
-- Career Coach Chatbot
+![AI Resume Suite Home Page](screenshot/Screenshot%202026-06-22%20165603.png)
+
+The home page provides access to the four tools:
+- ✅ Resume Checker
+- ✉️ Cover Letter Generator
+- 🎯 Resume Matcher & Scorer
+- 💬 Career Coach Chatbot
 
 ## 🛠️ Technology Stack
 
@@ -99,8 +101,8 @@ AI-Resume-Suite/
 ├── application.py      # Main Streamlit application
 ├── README.md           # This file
 ├── requirements.txt    # Python dependencies
-├── screenshots/        # Screenshots of the application
-└── .env.example        # Example environment file (if applicable)
+├── screenshot/         # Screenshots of the application
+└── .env                # Example environment file (if applicable)
 ```
 
 ## 🎯 How It Works

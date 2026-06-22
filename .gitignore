@@ -65,13 +65,7 @@ htmlcov/
 *.dll
 *.exe
 
-# Project Specific
-screenshot/
-*.jpg
-*.png
-*.pdf
-*.xlsx
-*.csv
+
 
 # Streamlit
 .streamlit/

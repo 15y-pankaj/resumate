@@ -263,7 +263,7 @@ if st.session_state.active_tool == "home":
     with col2:
         with st.container():
             st.markdown("### ✉️ Cover Letter Generator")
-            st.write("Paste a job description, upload your resume, and get a tailored 200–250 word cover letter you can download instantly.")
+            st.write("Paste a job description, upload your resume, and get a tailored 300–350 word cover letter you can download instantly.")
             if st.button("Open Cover Letter Generator →", key="home_cover"):
                 set_tool("cover_letter"); st.rerun()
 
@@ -345,7 +345,7 @@ elif st.session_state.active_tool == "cover_letter":
     st.markdown('<div class="main-header"><h1>✉️ Cover Letter Generator</h1><p>Tailored cover letters in seconds — just paste the JD and upload your resume.</p></div>', unsafe_allow_html=True)
 
     COVER_PROMPT = PromptTemplate.from_template("""
-Write a professional cover letter. Length: 200–250 words.
+Write a professional cover letter. Length: 300–350 words.
 
 Requirements:
 - Tailor specifically to the job description.
