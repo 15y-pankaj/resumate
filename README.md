@@ -98,13 +98,9 @@ Run the application:
 streamlit run application.py
 ```
 
-On Windows, the repository launcher avoids accidentally using a different
-global Python installation:
-```powershell
-.\run_app.ps1
-```
-
 The application will open in your default web browser at `http://localhost:8501`.
+
+Live demo: https://resumate1.streamlit.app/
 
 ## 📁 Project Structure
 
