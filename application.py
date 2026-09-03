@@ -224,7 +224,6 @@ with st.sidebar:
             if key != "resume_scorer":
                 st.session_state.scorer_pdf_bytes = None
                 st.session_state.scorer_pdf_name  = None
-            st.rerun()
 
     st.markdown("---")
     st.caption("Powered by Google Gemini + LangChain")
@@ -252,26 +251,26 @@ if st.session_state.active_tool == "home":
             st.markdown("### ✅ Resume Checker")
             st.write("Upload your resume and get a score out of 100 with detailed strengths, weaknesses, skill gaps, and suggested career steps.")
             if st.button("Open Resume Checker →", key="home_checker"):
-                set_tool("resume_checker"); st.rerun()
+                set_tool("resume_checker")
 
         with st.container():
             st.markdown("### 🎯 Resume Matcher & Scorer")
             st.write("Paste a job description and upload your resume. Get an ATS compatibility score, keyword gap analysis, and actionable improvements.")
             if st.button("Open Resume Scorer →", key="home_scorer"):
-                set_tool("resume_scorer"); st.rerun()
+                set_tool("resume_scorer")
 
     with col2:
         with st.container():
             st.markdown("### ✉️ Cover Letter Generator")
             st.write("Paste a job description, upload your resume, and get a tailored 300–350 word cover letter you can download instantly.")
             if st.button("Open Cover Letter Generator →", key="home_cover"):
-                set_tool("cover_letter"); st.rerun()
+                set_tool("cover_letter")
 
         with st.container():
             st.markdown("### 💬 Career Coach Chatbot")
             st.write("Upload your resume once and have an ongoing conversation with an AI career coach about roles, skill gaps, interview prep, and more.")
             if st.button("Open Career Coach →", key="home_coach"):
-                set_tool("career_coach"); st.rerun()
+                set_tool("career_coach")
 
 # ─────────────────────────────────────────────
 # ── TOOL 1: RESUME CHECKER ───────────────────
@@ -530,10 +529,10 @@ elif st.session_state.active_tool == "career_coach":
                     st.session_state.resume_context = context
                     st.session_state.chat_history = []
                     st.success("Resume loaded! Start chatting below.")
-                    st.rerun()
                 except Exception as e:
                     st.error(f"Could not read PDF: {e}")
-        st.stop()
+        if not st.session_state.resume_context:
+            st.stop()
 
     # ── Two-column layout once resume is ready ──
     left_col, right_col = st.columns([1, 1])
@@ -545,7 +544,7 @@ elif st.session_state.active_tool == "career_coach":
         if st.button("🔄 Upload a different resume", key="coach_reset"):
             st.session_state.resume_context = None
             st.session_state.chat_history = []
-            st.rerun()
+            st.stop()
 
     with right_col:
         st.subheader("Chat with your Career Coach")
@@ -582,7 +581,6 @@ Candidate Resume:
                 placeholder.markdown(response_text)
 
             st.session_state.chat_history.append(AIMessage(content=response_text))
-            st.rerun()
 
 # ─────────────────────────────────────────────
 # FOOTER

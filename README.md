@@ -76,6 +76,12 @@ The home page provides access to the four tools:
    pip install -r requirements.txt
    ```
 
+   On Windows, use the project virtual environment so Streamlit and `pypdf`
+   are installed into the same interpreter that runs the app:
+   ```powershell
+   .\r_venv\Scripts\python.exe -m pip install -r requirements.txt
+   ```
+
 3. Set your Google Gemini API key:
    ```bash
    # For Linux/Mac
@@ -90,6 +96,12 @@ The home page provides access to the four tools:
 Run the application:
 ```bash
 streamlit run application.py
+```
+
+On Windows, the repository launcher avoids accidentally using a different
+global Python installation:
+```powershell
+.\run_app.ps1
 ```
 
 The application will open in your default web browser at `http://localhost:8501`.
